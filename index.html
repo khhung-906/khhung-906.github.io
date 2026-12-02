@@ -182,6 +182,8 @@
           if (paper.page_link) links.push(`<a class="paper-link-btn" href="${paper.page_link}" target="_blank" rel="noopener">${_globeIcon} website</a>`);
           if (paper.code_link) {
             links.push(`<a class="paper-link-btn" href="${paper.code_link}" target="_blank" rel="noopener">${_ghIcon} code</a>`);
+          } else if (paper.code_placeholder) {
+            links.push(`<a class="paper-link-btn">${_ghIcon} code</a>`);
           }
           const linksHtml = links.length ? `<div class="paper-links">${links.join('')}</div>` : '';
 

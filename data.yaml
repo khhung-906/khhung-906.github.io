@@ -11,6 +11,18 @@ news_list:
     news: "Our paper <strong>AED</strong> is accepted by <strong>NeurIPS 2024</strong>!"
 
 paper_list:
+  - title: "Vision Pretraining for Efficient Online Reinforcement Learning"
+    image: "assets/images/vrp.png"
+    image_size: 1.0
+    tags: [selected, rl, robotics]
+    authors: "<strong>Kuo-Han Hung*</strong>, <a href='https://scholar.google.com/citations?user=3Eu7CagAAAAJ&hl=en'>Perry Dong</a>*, <a href='https://dorsa.fyi/'>Dorsa Sadigh</a>, and <a href='https://ai.stanford.edu/~cbfinn/'>Chelsea Finn</a>"
+    conference: "Under Review"
+    venue: "Under Review"
+    paper_link: "https://arxiv.org/abs/2611.38518"
+    code_link: ""
+    code_placeholder: true
+    page_link: "https://khhung-906.github.io/vrp/"
+    abstract: "VRP pretrains visual encoders with TD learning and an action-contrastive loss to capture task progress, making online RL far more sample-efficient where generic vision encoders fail."
   - title: "Reinforcement Learning for Real-Time Vision-Language-Action Policies"
     image: "assets/images/rt_expo_ft.png"
     video: "assets/images/rt_expo_ft_balance.mp4"
