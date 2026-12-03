@@ -53,6 +53,8 @@ paper_list:
     abstract: "EXPO-FT finetunes VLA policies with online RL via residual edits and Q-guided sampling, reaching reliable manipulation from minimal real-world experience."
   - title: "TQL: Scaling Q-Functions with Transformers by Preventing Attention Collapse"
     image: "assets/images/tql_teaser.png"
+    video: "assets/images/tql_animation.mp4"
+    video_contain: true
     # image: "assets/images/tql.png"
     # video: "assets/images/tql_scaling.mp4"
     # video_contain: true
