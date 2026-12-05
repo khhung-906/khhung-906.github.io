@@ -22,8 +22,8 @@ paper_list:
     conference: "Under Review"
     venue: "Under Review"
     paper_link: "https://arxiv.org/abs/2611.38518"
-    code_link: ""
-    code_placeholder: true
+    code_link: "https://github.com/khhung-906/vrp"
+    code_placeholder: false
     page_link: "https://khhung-906.github.io/vrp/"
     abstract: "VRP pretrains visual encoders with TD learning and an action-contrastive loss to capture task progress, making online RL far more sample-efficient where generic vision encoders fail."
   - title: "Reinforcement Learning for Real-Time Vision-Language-Action Policies"
